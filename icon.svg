@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="90" fill="#104c37"/><rect x="18" y="18" width="476" height="476" rx="75" fill="#faf3df"/><path d="M110 215V145L256 70l146 75v70M150 215h212" fill="none" stroke="#104c37" stroke-width="16"/><text x="256" y="310" text-anchor="middle" font-family="Georgia" font-size="108" font-weight="bold" fill="#104c37">ZARE</text><text x="256" y="355" text-anchor="middle" font-family="Georgia" font-size="40" fill="#104c37">Accounting</text><g fill="#c6a15b"><ellipse cx="256" cy="405" rx="45" ry="12"/><ellipse cx="256" cy="420" rx="45" ry="12"/><ellipse cx="256" cy="435" rx="45" ry="12"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#ead9ad"/></linearGradient>
+ <linearGradient id="green" x2="0" y2="1"><stop stop-color="#176b45"/><stop offset="1" stop-color="#063b28"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe18a"/><stop offset="1" stop-color="#b77b19"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#173b2b" flood-opacity=".22"/></filter>
+</defs>
+<rect width="512" height="512" rx="82" fill="#063b28"/>
+<rect x="14" y="14" width="484" height="484" rx="70" fill="url(#bg)" stroke="#d8ae54" stroke-width="5"/>
+<path d="M75 186V131l105-58 105 58v55" fill="none" stroke="#0a5135" stroke-width="12" stroke-linejoin="round"/>
+<path d="M92 184h178M235 184V98l62-34 62 34v86" fill="none" stroke="#0a5135" stroke-width="10"/>
+<path d="M74 205q80-49 160 0t204 0" fill="none" stroke="#b88b36" stroke-width="8"/>
+<text x="256" y="300" text-anchor="middle" font-family="Georgia,serif" font-size="104" font-weight="bold" letter-spacing="-5" fill="#06442e">ZARE</text>
+<path d="M93 322h326" stroke="#c28e2d" stroke-width="4"/>
+<text x="256" y="357" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-weight="bold" fill="#174c35">ACCOUNTING</text>
+<g filter="url(#shadow)">
+ <ellipse cx="145" cy="414" rx="44" ry="12" fill="#a96e13"/><rect x="101" y="385" width="88" height="29" rx="8" fill="url(#gold)" stroke="#9c681a" stroke-width="3"/><ellipse cx="145" cy="385" rx="44" ry="12" fill="#ffdf80" stroke="#a96e13" stroke-width="3"/>
+ <ellipse cx="210" cy="397" rx="43" ry="12" fill="#a96e13"/><rect x="167" y="365" width="86" height="32" rx="8" fill="url(#gold)" stroke="#9c681a" stroke-width="3"/><ellipse cx="210" cy="365" rx="43" ry="12" fill="#ffdf80" stroke="#a96e13" stroke-width="3"/>
+ <circle cx="281" cy="403" r="44" fill="url(#gold)" stroke="#fff0b8" stroke-width="5"/><circle cx="281" cy="403" r="34" fill="none" stroke="#986415" stroke-width="3"/><text x="281" y="418" text-anchor="middle" font-family="Georgia" font-size="40" font-weight="bold" fill="#79500e">Z</text>
+ <rect x="348" y="365" width="82" height="91" rx="12" transform="rotate(8 348 365)" fill="url(#green)" stroke="#d3aa58" stroke-width="4"/>
+ <rect x="362" y="378" width="51" height="15" rx="4" transform="rotate(8 362 378)" fill="#e9e4ce"/>
+ <g fill="#e9e4ce"><rect x="360" y="404" width="15" height="12" rx="3"/><rect x="383" y="407" width="15" height="12" rx="3"/><rect x="406" y="410" width="15" height="12" rx="3"/><rect x="357" y="426" width="15" height="12" rx="3"/><rect x="380" y="429" width="15" height="12" rx="3"/><rect x="403" y="432" width="15" height="12" rx="3"/></g>
+</g>
+<path d="M28 466q125-34 242 0t214 0v18H28z" fill="#06442e"/>
+<path d="M28 466q125-34 242 0t214 0" fill="none" stroke="#e1b34d" stroke-width="5"/>
+</svg>
